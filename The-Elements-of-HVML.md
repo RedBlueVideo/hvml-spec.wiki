@@ -98,3 +98,17 @@ An arbitrary grouping.
    ```
 
 ## The `title` element
+
+## The `video` element
+
+## The `episode` element
+
+## The `runtime` element
+
+## The `recorded` element
+
+## The `published` element
+
+## The `description` element
+
+## The `showing` element
