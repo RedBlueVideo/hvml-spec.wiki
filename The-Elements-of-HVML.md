@@ -32,6 +32,7 @@ This is the root node. Limit one per document. Required.
    ```xml
    <hvml xmlns="http://vocab.nospoon.tv/ovml#" xml:lang="fr"></hvml>
    ```
+
 ## The `group` element
 
 An arbitrary grouping.
@@ -48,19 +49,19 @@ An arbitrary grouping.
 - `type`
    - **Type:** `xs:string`
    - **Possible values:**
-     - `series`
+     - As a child of `hvml` or `group`: `series`
      - As a child of `glossary`: `profanity | nudity | sex | violence | drugs | scale`
 
 ### Examples
 
-1. Denoting an episodic television show.
+1. As a child of `hvml`: Denoting an episodic television show.
 
    ```xml
-    <group xml:id="hughs-vlog" type="series">
-      <!-- … -->
-    </group>
+   <group xml:id="hughs-vlog" type="series">
+     <!-- … -->
+   </group>
    ```
-2. Denoting a distinct “season” or “series” of an episodic television show.
+2. As a child of `group`: Denoting a distinct “season” or “series” of an episodic television show.
   
    ```xml
    <group xml:id="hughs-vlog" type="series">
@@ -69,21 +70,31 @@ An arbitrary grouping.
      </group>
    </group>
    ```
-3. Denoting a group of content rating classifications.
+3. As a child of `glossary`: Defining a group of content rating classifications.
   
    ```xml
    <group type="profanity">
      <rating code="L-" maturity="0" color="green">
        <title>No strong language</title>
-       <description>Content rated No strong language should be free of any strong, coarse, or other potentially offensive language. Even mild cursing such as "hell" and "damn" or words that are bleeped should be rated as L or L+.</description>
      </rating>
-     <rating code="L" maturity="0.5" color="yellow">
-       <title>Strong language</title>
-       <description>Content rated L may contain some expletives and profanity; however such words should be infrequent and not used in a sexual context. Content with expletives and profanity that have been bleeped should be rated L as well. An L may also indicate suggestive dialog, sexual innuendo, or other discussion of adult themes. Other L-rated speech may include the expression of strong views and opinions that viewers are likely to find offensive, disreschemetful, or otherwise controversial.</description>
-     </rating>
+     <!-- … -->
      <rating code="L+" maturity="1" color="red">
        <title>Explicit language</title>
-       <description>Content rated L+ may contain persistent use of expletives and profanity. It may also include coarse and vulgar dialogue that is sexually explicit.</description>
      </rating>
    </group>
    ```
+4. As a child of `glossary`: Defining a group of content ranking classifications.
+
+   ```xml
+   <group type="scale">
+     <score xml:id="nstv-ma" code="Ma" rank="1">
+       <title>Masterpiece</title>
+     </score>
+     <!-- … -->
+     <score xml:id="nstv-u" code="U" rank="0">
+       <title>Unwatchable</title>
+     </score>
+   </group>
+   ```
+
+## The `title` element
