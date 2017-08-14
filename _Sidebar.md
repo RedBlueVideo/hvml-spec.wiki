@@ -1,1 +1,2 @@
-[The `hvml` element](https://github.com/RedBlueVideo/hvml/wiki/The-Elements-of-HVML#the-hvml-element)
+1. [The `hvml` element](https://github.com/RedBlueVideo/hvml/wiki/The-Elements-of-HVML#the-hvml-element)
+2. [The `group` element](https://github.com/RedBlueVideo/hvml/wiki/The-Elements-of-HVML#the-group-element)
