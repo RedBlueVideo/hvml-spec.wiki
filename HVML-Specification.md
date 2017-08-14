@@ -1,5 +1,3 @@
-# HVML Specification
-
 ## Background
 
 
